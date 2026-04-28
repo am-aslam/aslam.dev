@@ -13,7 +13,6 @@
     "@fontsource/space-grotesk": "^5.1.1",
     "framer-motion": "^12.4.2",
     "lucide-react": "^0.468.0",
-    "next": "15.1.6",
     "react": "19.0.0",
     "react-dom": "19.0.0",
     "three": "^0.172.0"
@@ -25,7 +24,8 @@
     "@types/three": "^0.184.0",
     "autoprefixer": "^10.4.20",
     "eslint": "^8.57.1",
-    "eslint-config-next": "15.1.6",
+    "eslint-config-next": "^16.2.4",
+    "next": "^16.2.4",
     "postcss": "^8.5.1",
     "tailwindcss": "^3.4.17",
     "typescript": "^5.7.3"
